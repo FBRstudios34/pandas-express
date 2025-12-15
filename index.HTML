@@ -1,0 +1,194 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda Delivery Rápida</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ff9327cf;
+      font-family: 'Segoe UI';
+      color: white;
+      padding: 10px;
+      text-align: center;
+      position: static;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      background-color: #333;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      display: block;
+    }
+    nav ul li a:hover {
+      background-color: #ff9327cf;
+      border-radius: 5px;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    /* Sección de menú */
+    .menu ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      background: rgb(255, 255, 255);
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    .menu li {
+      padding: 15px 20px;
+      border-bottom: 1px solid #eee;
+      font-weight: bold;
+      color: #333;
+    }
+    .menu li:last-child {
+      border-bottom: none;
+    }
+    .productos ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .productos li {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .productos img {
+      max-width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .productos img:hover {
+      transform: scale(1.05);
+    }
+    .productos p {
+      margin: 10px 0 0;
+      font-weight: bold;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+    .encabezado {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo-cerca {
+      width: 150px;
+      height: 150px;
+      border-radius: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="encabezado">
+    <img src="https://images.seeklogo.com/logo-png/48/2/food-delivery-symbol-logo-png_seeklogo-486549.png" alt="Logo BiteExpress" class="logo-cerca"/>
+    
+    <div class="header">
+      <h1>Panda Express</h1>
+      <p>¡Ya hace hambre!</p>
+    </div>
+  </div>
+  </header>
+
+  <nav>
+  <ul>
+    <li><a href="menu.html">Menú</a></li>
+    <li><a href="productos.html">Productos</a></li> 
+    <li><a href="sobre.html">Sobre Nosotros</a></li>
+    <li><a href="contactos.html">Contacto</a></li>
+  </ul>
+</nav>
+
+
+  <main>
+    <section id="menu" class="menu">
+      <h2>Menú</h2>
+      <ul>
+        <li>Pizza Pepperonni    - S/10.00 </li>
+        <li>Hamburguesa Clásica - S/5.40 </li>
+        <li>Sopa de Pollo       - S/9.00 </li>
+        <li>Chaufa de pollo     - S/17.00 </li>
+        <li>Brownies            - S/7.50 </li>
+        <li>Gaseosa Coca Cola   - S/4.50 </li>
+        <li>Pepsi 3L            - S/6.40 </li>
+        <li>Limonada Fresca     - S/3.50 </li>
+      </ul>
+    </section>
+
+    <section id="productos" class="productos">
+      <h2>Productos mas vendidos</h2>
+      <ul>
+        <li>
+          <a href="https://www.tottus.com.pe/tottus-pe/articulo/115805820/pizza-pepperoni-personal/115805822" target="_blank" rel="noopener noreferrer">
+            <img src="pizza!.jpg" alt="Pizza" />
+          </a>
+          <p>Pizza Pepperoni</p>
+        </li>
+        <li>
+          <a href="https://www.burgerking.pe/" target="_blank" rel="noopener noreferrer">
+            <img src="hamburger.avif" alt="Hamburguesa" />
+          </a>
+          <p>Hamburguesa Clásica</p>
+        </li>
+        <li>
+          <a href="https://www.burgerking.pe/" target="_blank" rel="noopener noreferrer">
+            <img src="gaseosa.jpg" alt="Gaseosa" />
+          </a>
+          <p>Gaseosa Coca Cola</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="sobre-nosotros">
+      <h2>Sobre Nosotros</h2>
+      <p>En Panda Express sabemos lo importante que es disfrutar de una comida deliciosa sin perder tiempo. Por eso, nos dedicamos a llevar hasta tu puerta los mejores sabores de forma rápida, confiable y fresca.
+        Nuestro compromiso es ofrecer productos de alta calidad y un servicio eficiente para que puedas pedir tu comida favorita cuando quieras, sin complicaciones. Ya sea para una cena rápida, un almuerzo en la oficina o una reunión con amigos, estamos aquí para hacer tu día más sabroso y sencillo.
+        Con un equipo apasionado y tecnología de punta, garantizamos entregas express para que cada bocado llegue justo a tiempo. Porque en Bite Express, tu hambre no espera.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes preguntas? Escríbenos a <a href="https://www.youtube.com/">contacto@BiteExpress.com</a> o llámanos al +51 940 151 995 .</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Panda Express. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
